@@ -1,0 +1,11 @@
+# Local secret material. Encrypted SOPS files are safe to commit; raw keys are not.
+keys.txt
+*.agekey
+
+# Local SSH private keys should never live in this repository.
+id_ed25519*
+*.pem
+
+# Temporary nixos-anywhere staging directories.
+.extra-files/
+tmp/

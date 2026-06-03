@@ -1,0 +1,8 @@
+keys:
+  - &laptop_age_key age1replace_this_with_your_public_age_recipient
+
+creation_rules:
+  - path_regex: secrets/[^/]+\.ya?ml$
+    key_groups:
+      - age:
+          - *laptop_age_key

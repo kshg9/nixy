@@ -1,0 +1,8 @@
+keys:
+  - &laptop_age_key age1eqy8xjnmc7z7n6wnqn59dn3ad7hgdsp74zlcc3f4sxt375p87urs8xz9zw
+
+creation_rules:
+  - path_regex: secrets/[^/]+\.ya?ml$
+    key_groups:
+      - age:
+          - *laptop_age_key
