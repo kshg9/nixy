@@ -56,6 +56,7 @@
     isNormalUser = true;
     description = "ksh";
     extraGroups = [ "networkmanager" "wheel" ];
+    initialPassword = "changeme";
   };
 
   home-manager.useGlobalPkgs = true;
